@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" type="text/css" href="bootstrap/bootstrap.min.css">
+  <script type="text/javascript" src="js/bootstrap.min.js"></script>
+  <title>Práctica 10</title>
+</head>
+
+<body>
+
+<!-- Navegación -->
+<header>
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#">Mi Página</a>
+      <ul class="nav justify-content-end">
+        <li class="nav-item">
+          <a class="nav-link active" href="#">Inicio</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Nosotros</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Galería</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link disabled" href="#" tabindex="-1" aria-disabled="true">Contacto</a>
+        </li>
+      </ul>
+    </div>
+  </nav>
+</header>
+
+<!-- Sección principal -->
+<article class="py-4">
+  <div class="container">
+    <h1 class="text-center">Mi Página con Bootstrap</h1>
+    <p class="text-center">
+      Bootstrap es un framework front-end utilizado para desarrollar aplicaciones web y sitios mobile,
+      con un layout que se adapta a la pantalla del dispositivo.
+    </p>
+  </div>
+</article>
+
+<!-- Tabla -->
+<div class="container mb-4">
+  <table class="table table-striped table-bordered">
+    <thead class="table-dark">
+      <tr>
+        <th scope="col">#</th>
+        <th scope="col">Nombre</th>
+        <th scope="col">Paterno</th>
+        <th scope="col">Materno</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <th scope="row">1</th>
+        <td>Luis</td>
+        <td>Ramos</td>
+        <td>Gómez</td>
+      </tr>
+      <tr>
+        <th scope="row">2</th>
+        <td>María</td>
+        <td>Castro</td>
+        <td>López</td>
+      </tr>
+      <tr>
+        <th scope="row">3</th>
+        <td>Carlos</td>
+        <td>Sánchez</td>
+        <td>Díaz</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<!-- Cards -->
+<div class="container text-center mb-5">
+  <div class="row">
+    <div class="col-md-4">
+      <div class="card shadow">
+        <div class="card-body">
+          <h5 class="card-title">Compiladores</h5>
+          <h6 class="card-subtitle mb-2 text-muted">Subtítulo</h6>
+          <p class="card-text">Texto.</p>
+          <a href="#" class="card-link">Link 1</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card shadow">
+        <div class="card-body">
+          <h5 class="card-title">Contabilidad</h5>
+          <h6 class="card-subtitle mb-2 text-muted">Subtítulo</h6>
+          <p class="card-text">Texto.</p>
+          <a href="#" class="card-link">Link 2</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card shadow">
+        <div class="card-body">
+          <h5 class="card-title">Base de Datos</h5>
+          <h6 class="card-subtitle mb-2 text-muted">Subtítulo</h6>
+          <p class="card-text">Texto.</p>
+          <a href="#" class="card-link">Link 3</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Footer -->
+<footer class="bg-dark text-white text-center py-3">
+  <div class="container">
+    <div class="row">
+      <div class="col-md-6">
+        UBICACIÓN <br>
+        Tuxtla Gutiérrez, Chiapas
+      </div>
+      <div class="col-md-6">
+        CONTACTO <br>
+        <a href="mailto:dgabriens.proel@uach.mx" class="text-white">dgabriens.proel@uach.mx</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
